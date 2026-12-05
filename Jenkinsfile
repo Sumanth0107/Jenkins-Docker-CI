@@ -4,13 +4,13 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "ved-app"
-        DOCKER_EXE = '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"'
+        DOCKER_EXE = '"C:\Users\suman\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe"'
     }
 
     stages {
         stage('1. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe app.py'
+                bat 'C:\Users\suman\AppData\Local\Programs\Python\Python315\python.exe'
             }
         }
 
